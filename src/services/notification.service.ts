@@ -5,7 +5,7 @@ import { isPlatformBrowser } from '@angular/common';
 export class NotificationService {
   private platformId = inject(PLATFORM_ID);
   private originalTitle = 'Açaí da Rafinha';
-  private notificationSound: HTMLAudioElement;
+  private notificationSound!: HTMLAudioElement;
   private intervalId: any;
   private isFlashing = false;
 
