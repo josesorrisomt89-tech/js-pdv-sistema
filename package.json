@@ -1,0 +1,22 @@
+{
+  "name": "acai-da-rafinha-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:prod": "node build.mjs"
+  },
+  "dependencies": {
+    "@angular/common": "^18.0.0",
+    "@angular/compiler": "^18.0.0",
+    "@angular/core": "^18.0.0",
+    "@angular/forms": "^18.0.0",
+    "@angular/platform-browser": "^18.0.0",
+    "rxjs": "^7.8.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/uuid": "^9.0.8",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.5"
+  }
+}
